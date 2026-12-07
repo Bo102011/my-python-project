@@ -1,6 +1,6 @@
 def add(a, b):
     # 故意写错，返回乘积，制造测试失败
-    return a * b
+    return a + b
 
 def multiply(a, b):
     return a * b
